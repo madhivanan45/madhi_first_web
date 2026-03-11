@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tick Symbol Example</title>
+  <style>
+    #tick{
+      font-size: 48px;
+      color: green;
+      display: none; 
+      margin: 0;
+      width: 40%;
+      height: 40%;
+    }
+    div{
+        margin-top: 10%;
+    }
+  </style>
+</head>
+<body>
+<center>
+<img id="tick" src="pavi6.png" >
+</center>
+<script>
+  // Show the tick after 1 second
+  setTimeout(() => {
+    document.getElementById("tick").style.display = "block";
+  },0);
+
+  // Hide the tick after 4 seconds (show for 3 seconds)
+  setTimeout(() => {
+    document.getElementById("tick").style.display = "none";
+  }, 2000);
+</script>
+<center>
+<div>
+    <h3>Successfully Registered</h3>
+    <button>
+        <a href="index.html">Items</a>
+    </button>
+</div>
+</center>
+
+</body>
+</html>
